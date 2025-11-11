@@ -1,0 +1,25 @@
+:root {
+    /* --- カラーパレット（ミライシフト風のパステル調） --- */
+    --color-primary:       #FBC4D4; /* ソフトピンク */
+    --color-secondary:     #FFF4F2; /* 温かみのあるオフホワイト */
+    --color-accent:        #FF9FA8; /* コーラルピンク */
+    --color-bg:            #FFFFFF; /* 全体背景 */
+    --color-text:          #333333; /* メインテキスト */
+    --color-text-light:    #666666; /* 補助テキスト */
+  
+    /* --- タイポグラフィ --- */
+    --font-heading:        'M PLUS Rounded 1c', sans-serif;
+    --font-body:           'Noto Sans JP', sans-serif;
+    --line-height:         1.8;
+  
+    /* --- 余白 --- */
+    --spacing-xs:          4px;
+    --spacing-s:           8px;
+    --spacing-m:           16px;
+    --spacing-l:           24px;
+    --spacing-xl:          40px;
+  
+    /* --- 角丸 --- */
+    --radius-base:         12px;
+  }
+  

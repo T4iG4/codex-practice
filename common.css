@@ -1,0 +1,135 @@
+@charset "UTF-8";
+/* seccion.css — ページ固有 */
+
+@import url("../css/common.css");
+
+/* メインコンテナ */
+.main {
+  max-width: 120rem;
+  margin: 0 auto var(--spacing-xl);
+  padding: var(--spacing-l);
+  background-color: var(--color-bg);
+  border-radius: var(--radius-base);
+}
+
+/* TOP イメージ */
+.section-top__image {
+  position: relative;
+  height: 100vh;
+  background: url("../img/aca329c6b9d4cbee9100c41893a20c4b.jpeg") center top / cover no-repeat;
+}
+.section-top__image h2 {
+  position: absolute;
+  bottom: var(--spacing-xl);
+  left: var(--spacing-l);
+  font-family: var(--font-heading);
+  font-size: 3.2rem;
+  color: var(--color-bg);
+}
+
+/* ABOUT セクション */
+.section-about {
+  margin: var(--spacing-xl) var(--spacing-l);
+}
+.section-about h3 {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  color: var(--color-text);
+  margin: 0 0 var(--spacing-l);
+  text-align: center;
+}
+.section-about__paragraph1,
+.section-about__paragraph2,
+.section-about__paragraph3,
+.section-about__paragraph4,
+.section-about__paragraph5 {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-l);
+  color: var(--color-text);
+  text-align: left;
+}
+.imagebox1,
+.imagebox2 {
+  width: 30rem; height: 30rem;
+  border-radius: var(--radius-base);
+  overflow: hidden;
+  margin: var(--spacing-xl) auto;
+}
+.imagebox1 img,
+.imagebox2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* STEP セクション */
+.section-step {
+  background-color: var(--color-secondary);
+  padding: var(--spacing-xl) 0 var(--spacing-xl);
+}
+.section-step__item {
+  background-color: var(--color-bg);
+  border-radius: var(--radius-base);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  padding: var(--spacing-l);
+  margin-bottom: var(--spacing-xl);
+}
+.section-step__item-title {
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  margin-bottom: var(--spacing-m);
+  color: var(--color-primary);
+  text-align: left;
+}
+.section-step__discription1,
+.section-step__discription2,
+.section-step__discription3,
+/* … 略 … */
+.section-step__discription10 {
+  font-size: 2rem;
+  line-height: var(--line-height);
+  margin-bottom: var(--spacing-m);
+  color: var(--color-text);
+  text-align: left;
+}
+
+/* サービスボタン */
+.section-service__button {
+  display: block;
+  max-width: 50rem;
+  margin: var(--spacing-xl) auto 0;
+  padding: var(--spacing-m) var(--spacing-xl);
+  font-size: 2.4rem;
+  font-family: var(--font-body);
+  font-weight: 500;
+  text-align: center;
+  border-radius: var(--radius-base);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+.section-service__button:hover {
+  background-color: var(--color-primary);
+}
+
+/* レスポンシブ */
+@media (min-width: 1040px) {
+  .section-top__image h2 {
+    font-size: 4.8rem;
+    bottom: var(--spacing-l);
+  }
+  .section-about {
+    display: flex;
+    gap: var(--spacing-xl);
+    margin: var(--spacing-xl) var(--spacing-l);
+  }
+  .section-about__paragraph1 { width: 41.7rem; }
+  .imagebox2 { margin: -3.7rem 0 var(--spacing-l) 16rem; }
+  .section-step {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+    margin: var(--spacing-xl) var(--spacing-l);
+  }
+}
